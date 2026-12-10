@@ -1,1 +1,1 @@
-https://vivid-learn50.learninghub.fit/start
+17ebook.com
